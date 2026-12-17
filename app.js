@@ -41,7 +41,8 @@ const details={
     "points": [
       "Select source moments with Gemini and render them with FFmpeg and Whisper captions.",
       "Persist resumable YouTube uploads and handle channel limits and shared API quota.",
-      "Schedule work per channel and use channel analytics to review performance."
+      "Schedule work per channel and use channel analytics to review performance.",
+      "Render narrated previews with portrait framing, timed captions, and checks against the original media hash."
     ],
     "stack": [
       "Python",
@@ -113,6 +114,22 @@ const details={
       "Python",
       "JavaScript",
       "Model evaluation"
+    ]
+  },
+  "oakfall": {
+    "category": "ROBLOX RPG PROTOTYPE",
+    "title": "Are You Satisfied?",
+    "description": "A locally tested Roblox RPG prototype set in Oakfall.",
+    "points": [
+      "Create characters with allocated attributes and multiple save slots.",
+      "Complete server-controlled quests and talk with town residents.",
+      "Save character progress to SQLite for local Studio playtests."
+    ],
+    "stack": [
+      "Luau",
+      "Roblox Studio",
+      "Python",
+      "SQLite"
     ]
   }
 };
