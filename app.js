@@ -77,7 +77,9 @@ const details={
     "points": [
       "Manage properties, leases, and rent records and generate PDF invoices and receipts.",
       "Use MFA, database transactions, row locks, and idempotency keys to protect payment records.",
-      "Preserve auditable ledger history; recording a payment does not move funds."
+      "Preserve auditable ledger history; recording a payment does not move funds.",
+      "Enroll invited family members with device-verified passkeys and scope their workspace access.",
+      "Keep encrypted source documents with immutable originals and checked download integrity."
     ],
     "stack": [
       "Django",
@@ -123,7 +125,8 @@ const details={
     "points": [
       "Create characters with allocated attributes and multiple save slots.",
       "Complete server-controlled quests and talk with town residents.",
-      "Save character progress to SQLite for local Studio playtests."
+      "Save character progress to SQLite for local Studio playtests.",
+      "Resolve weapon clashes, guard breaks, projectile spells, and healing through server combat rules."
     ],
     "stack": [
       "Luau",
